@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>To Do List</h2>
+
+  <div class="input-area">
+    <input type="text" id="todoInput" placeholder="Add a todo...">
+    <input type="date" id="dateInput">
+    <button id="addBtn">+</button>
+  </div>
+
+  <div class="control-area">
+    <select id="filterSelect">
+      <option value="all">Filter</option>
+      <option value="completed">Completed</option>
+      <option value="uncompleted">Uncompleted</option>
+    </select>
+    <button id="deleteAllBtn">Delete All</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Due Date</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="todoTable">
+      <tr id="noTask">
+        <td colspan="4">No task found</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p id="errorMsg"></p>
+</div>
+
+<!-- WAJIB di paling bawah -->
+<script src="script.js"></script>
+</body>
+</html>
